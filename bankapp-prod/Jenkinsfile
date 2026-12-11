@@ -7,7 +7,7 @@ pipeline {
     stages {
         stage ('CheckOut from Git') {
             steps {
-                git branch: 'prod', url:'https://github.com/bkrrajmali/bankapp.git'
+                git branch: 'prod', url:'https://github.com/kessuBhattarai/bankapp.git'
             }
         }
 
