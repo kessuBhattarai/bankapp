@@ -11,6 +11,13 @@ pipeline {
             }
         }
 
-       
+        stage ('Maven Compile') {
+            steps {
+                echo "This is Maven Compile Stage"
+                dir('backend') {
+                    sh 'mvn -B compile'
+                }
+            }
+        }
     }
 }
